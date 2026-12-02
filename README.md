@@ -7,13 +7,10 @@
 ###  To determine the acceleration of four bar linkages given, input is crank(ω2) and find the angular acceleration of coupler (α3) and rocker(α4).
 
 ## REQUIREMENTS:
-###  ●	Mech Analyzer software.
-###  ●	Processor: Minimum 1.5 GHz
-###  ●	RAM: Minimum 512 MB
-###  ●	Operating System: Windows XP, Windows Vista, Windows 7, Windows 8 or higher.
-###  ●	Dependencies: Microsoft .Net 2.0 framework
-###  ●	Mini Drafter.
-###  ●	Geometry instruments.
+###  * Virtual Labs Software
+### * Computer or Laptop
+### * Web Browser
+### * Internet Connection
 
 ## PROCEDURE:
 ###  1. Launch the Virtual Lab and choose the experiment titled Acceleration Analysis of Grashof Four Bar Mechanism.
